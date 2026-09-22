@@ -3,10 +3,7 @@
 ## Submission Requirement
 
 ## Team Members: 
-Katrine Klapacz
-email: klapa@iastate.edu
-Abigail Good
-email: ag8220@iastate.edu
+Abigail Good and Katrine Klapacz
 
 ## Project Description: 
 We created a digital cookbook web application. Users can view and review public recipes. They can also manage a private cookbook with saved publc recipes and added personal recipes, as well as a shopping list. 
